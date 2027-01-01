@@ -15,6 +15,7 @@ shows, or private project data.
 - `index.html` - GENERATED output; never edit by hand, edit `template.html` and rebuild.
 - `resume.html` / `resume.pdf` - printable resume (Letter, 0.55in/0.65in margins, serif).
   The PDF is the downloadable copy; regenerate it whenever `resume.html` changes.
+- `apps/` - the public apps page (/apps/), a copy of `~/projects/AppsPage/site`; edit there, then copy over.
 - `images/` - source photos and logos referenced by `build.py`.
 
 ## Build / publish
